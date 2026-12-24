@@ -4,6 +4,14 @@ project:
   render: ["*.qmd", "!research.qmd"]
 website:
   title: Fumiya Nagashima
+  site-url: "https://fumiyanagashima.github.io/"
+  google-analytics: "G-YX6N3CCDW7"
+  description: >-
+    Fumiya Nagashima, Associate Professor at Kindai
+    University. Research in environmental economics,
+    industrial ecology, international trade and
+    global supply chains.
+  favicon: images/favicon.png
   navbar:
     background: "#102f40"
     foreground: "#ffffff"
@@ -24,6 +32,11 @@ format:
     theme: cosmo
     css: styles.css
     anchor-sections: false
+
+    include-in-header: 
+      text: |
+        <meta name="google-site-verification" content="O898deyN0myvpNqGtoVM_UCQNfJ2ZYLyyj1McxtrP4Y" />
+
     grid:
       body-width: 1020px
       sidebar-width: 50px

@@ -1,33 +1,21 @@
 ---
-title: Curriculum vitae
+title: "CV"
+toc: false
+resources:
+  - files/Fumiya_Nagashima_CV.pdf
 ---
 
-## Academic appointments
-
-**2022–present**　Associate Professor, Faculty of Economics, Kindai University
-
-**2021–2022**　Lecturer, Kindai University
-
-**2019–2021**　Specially Appointed Lecturer, Kindai University
-
-**2017–2019**　JSPS Research Fellow (DC2)
-
-## Education
-
-**2019**　Ph.D. in Economics, Kyushu University
-
-**2016**　M.A. in Economics, Kyushu University (early completion)
-
-**2015**　B.A. in Economics, Kyushu University
-
-## Memberships
-
-- Institute of Life Cycle Assessment, Japan
-- Pan Pacific Association of Input-Output Studies
-- International Input-Output Association
-
-## Research profiles
-
-[Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57192682633) · [Web of Science](https://www.webofscience.com/wos/author/record/F-8987-2018) · [ResearchGate](https://www.researchgate.net/profile/Fumiya_Nagashima) · [Kudos](https://www.growkudos.com/profiles/272576) · [LinkedIn](https://www.linkedin.com/in/fumiya-nagashima-154401160) · [日本の研究.com](https://research-er.jp/researchers/view/791673)
-
-[Publications](publications.qmd) · [Conference presentations](talks.qmd)
+```{=html}
+<style>
+.cv-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:0 0 1rem}
+.cv-actions a{color:#116b65;border:1px solid #116b65;border-radius:6px;padding:.4rem .85rem;font-size:.92rem;text-decoration:none}
+.cv-actions a[download]{color:white;background:#116b65}
+.cv-actions a:hover,.cv-actions a:focus-visible{background:#102f40;color:white;border-color:#102f40}
+.cv-viewer{display:block;width:100%;height:76vh;min-height:420px;border:1px solid #ccd9dc;border-radius:5px;box-sizing:border-box}
+</style>
+<div class="cv-actions">
+<a href="files/Fumiya_Nagashima_CV.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+<a href="files/Fumiya_Nagashima_CV.pdf" download="Fumiya_Nagashima_CV.pdf">Download PDF ↓</a>
+</div>
+<iframe class="cv-viewer" src="files/Fumiya_Nagashima_CV.pdf#view=FitH" title="Fumiya Nagashima — Curriculum vitae (PDF)"></iframe>
+```

@@ -25,9 +25,7 @@ description: "Research on international trade, emissions and labour risks at Kin
 # Fumiya Nagashima
 
 **Associate Professor**  
-Faculty of Economics, Kindai University, Japan
-
-I study how trade connects the goods we buy to emissions, energy use and labour risks in the countries that produce them.
+[Faculty of Economics](https://www.kindai.ac.jp/economics/){target="_blank"}, [Kindai University](https://www.kindai.ac.jp/english/){target="_blank"}, Japan [![](images/map.svg){.map-icon}](https://www.google.com/maps/search/?api=1&query=Kindai+University+Higashiosaka+Campus){target="_blank" rel="noopener" title="View on Google Maps" aria-label="View on Google Maps"}
 
 [![](images/email.svg){.profile-icon} Email](mailto:nagashima@eco.kindai.ac.jp){.profile-link} · [![](images/googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](images/orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [![](images/researchgate.svg){.profile-icon} ResearchGate](https://www.researchgate.net/profile/Fumiya-Nagashima-2){.profile-link} · [![](images/github.svg){.profile-icon} GitHub](https://github.com/FumiyaNagashima){.profile-link} · [![](images/linkedin.png){.profile-icon} LinkedIn](https://jp.linkedin.com/in/fumiya-nagashima-154401160){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/?lang=en)
 
@@ -35,9 +33,9 @@ I study how trade connects the goods we buy to emissions, energy use and labour 
 
 ## Research Interests
 
-Environmental economics, industrial ecology, and multi-regional input–output analysis.
+My research lies at the intersection of environmental economics and industrial ecology. I investigate the environmental and social consequences of international trade and global supply chains, primarily using multi-regional input–output analysis.
 
-My current research focuses on carbon emissions embodied in trade, climate policy, food security, and forced labour risks in global supply chains.
+My current research focuses on carbon emissions embodied in trade, climate policy, energy and food security, and forced labour risks in global supply chains.
 
 [All publications →](publications.qmd)
 

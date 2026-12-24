@@ -3,7 +3,7 @@ title: 永島 史弥
 lang: ja
 ---
 
-**近畿大学 経済学部 経済学科 准教授**
+**[近畿大学 経済学部 経済学科](https://www.kindai.ac.jp/economics/){target="_blank"} 准教授** [![](images/map.svg){.map-icon}](https://www.google.com/maps/search/?api=1&query=Kindai+University+Higashiosaka+Campus){target="_blank" rel="noopener" title="View on Google Maps" aria-label="View on Google Maps"}
 
 環境経済学・産業連関分析・経済統計・産業エコロジー
 
