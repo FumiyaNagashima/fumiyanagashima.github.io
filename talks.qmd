@@ -4,7 +4,7 @@ toc: true
 toc-depth: 2
 ---
 
-## International conference presentations
+## International conference
 
 ### 2027
 
@@ -90,7 +90,7 @@ Kito, M., Kagawa, S., **Nagashima, F.**, Shironitta, K., “Analyzing the CO 2 e
 
  **Nagashima, F.**, Shironitta, K., Kagawa, S., Nansai, K., “Structural Path Analysis of Air Pollutants Generated in Asian Countries”, The 7th International Conference on Life Cycle Management, Bordeaux, France, August 30–September 2.
 
-## Domestic conference presentations
+## Domestic conference
 
 ### 2026
 

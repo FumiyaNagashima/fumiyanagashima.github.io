@@ -1,6 +1,6 @@
 ---
-pagetitle: "Fumiya Nagashima | Environmental Economics"
-description: "Research on international trade, emissions and labour risks at Kindai University, Japan."
+pagetitle: "永島史弥 | Kindai University"
+description: "Fumiya Nagashima (永島史弥) is an Associate Professor at Kindai University, Japan, specializing in environmental economics, industrial ecology, multi-regional input-output analysis, and global supply chains."
 ---
 
 

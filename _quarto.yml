@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  render: ["*.qmd", "!research.qmd"]
+  render: ["*.qmd", "!research.qmd", "!about.qmd"]
 website:
   title: Fumiya Nagashima
   site-url: "https://fumiyanagashima.github.io/"
