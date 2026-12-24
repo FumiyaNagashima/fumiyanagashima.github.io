@@ -1,0 +1,174 @@
+---
+title: "Conference presentations"
+toc: true
+toc-depth: 2
+---
+
+## International conference presentations
+
+### 2027 · Scheduled
+
+**Nagashima, F.**, Nakamoto, Y., Tokito, S., Tanaka, T. “Global Food Demand and Forced Labour Risks: A Multi-Regional Input-Output Assessment of Agricultural and Food Supply Chains”, The 71st Annual Conference of the Australasian Agricultural & Resource Economics Society, Melbourne, 2–5 February, 2027.
+
+### 2026
+
+**Nagashima, F.** “Quantifying Forced Labour Footprints in Global Manufacturing Supply Chains: Evidence from Japan’s Final Consumption”, The 17th Biennial International Conference on EcoBalance, Nagoya, 10–13 November, 2026.
+
+Doi, H., Higuchi, M., **Nagashima, F.**, Shigetomi, Y., Nakaishi, T. “Toward Estimating the Bad Labor Footprint of Household Food Waste in Japan”, The 17th Biennial International Conference on EcoBalance, Nagoya, 10–13 November, 2026.
+
+**Nagashima, F.** “Invisible Forced Labour in Japan’s Manufacturing Supply Chains”, The 32nd International Input-Output Conference, Seville, 22–27 June, 2026.
+
+### 2025
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Identifying the driving forces of embodied emissions from intermediate goods exports”, The 12th International Conference on Industrial Ecology, Singapore, 1–4 July, 2025.
+
+### 2024
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Throughflow-based emissions of intermediate goods exports and its drivers”, The 16th Biennial International Conference on EcoBalance, Sendai, 4–6 September, 2024.
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Estimating Life Cycle Carbon Emissions from Intermediate Goods and Its Driving Force”, The 30th International Input-Output Conference, Santiago, 1–5 Ju ly, 2024.
+
+Takahashi, K., Tokito, S., **Nagashima, F.** “The domestic labor market impacts of GVC participation: Identifying India's GVC upgrade process”, The 8th International Conference on Economic Structure, Osaka, 16–17 March, 2024.
+
+### 2023
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Structural Emission Attribution in the Global Supply Chain and Climate Policy Making”, The 29th International Input-Output Conference, Alghero, 25–30 June, 2023.
+
+### 2022
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Carbon Footprint Analysis Based on the Structural Position in the Global Supply-Chain Networks”, The 28th International Input-Output Conference, Langkawi Island, 29 August-2 September, 2022.
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Critical Transmission Industries in the Global Supply Chain Networks to Reduce Embodied Emissions”, SETAC Europe 32th Annual Meeting, Copenhagen, 15–19 May, 2022.
+
+### 2021
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Hub Industries in the Global Supply Chains Networks to Reduce Embodied Emissions”, Networks 2021, online, 5–10 July, 2021.
+
+Mitoma, H., **Nagashima, F.**, Kagawa, S., Nansai, K. “PM2.5 Emission-related Mortalities in India: A Supply Chain Analysis ”, The 14th Biennial International Conference on EcoBalance, Online, 4–5 March, 2021.
+
+### 2020
+
+Kito, M., **Nagashima, F.**, Kagawa, S., Nansai, K. “Drivers of CO2 Emissions in International Aviation: The Case of Japan”, The 28th International Input-Output Conference, Kuala Lumpur, Malaysia, 5 July -10 July, 2020. (Postponed to 2021 due to COVID-19)
+
+Mitoma, H., **Nagashima, F.**, Kagawa, S., Nansai, K. “Identifying Supply Chain Paths for Mitigating PM2.5 Mortality in India ”, The 28th International Input-Output Conference, Kuala Lumpur, Malaysia, 5 July -10 July, 2020. (Postponed to 2021 due to COVID-19)
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. “Detecting Inter-Industrial Clusters in the Supply Chain Networks to Reduce Embodied Emissions”, SETAC Europe 30th Annual Meeting, Dublin, Ireland --> online, 3 May -7 May, 2020.
+
+Tokito, S., Hanaka, T., **Nagashima, F.** “Comprehensive analysis of carbon footprint based on the relative location in the global supply chains”, SETAC Europe 30th Annual Meeting, Dublin, Ireland --> online, 3 May -7 May, 2020.
+
+### 2019
+
+Kito, M., **Nagashima, F.**, Shironitta, K., Kagawa, S. “Decomposition of Lifecycle CO 2 Emissions Associated with International Flights of the Japanese Airline Industry”, The 27th International Input-Output Conference, Glasgow, Scotland, 30 June -5 July, 2019.
+
+Mitoma, H., **Nagashima, F.**, Kagawa, S., Nansai, K. “Identifying Critical Supply Chain Paths and Key Sectors for Mitigating PM 2.5 Mortality in India”, The 27th International Input-Output Conference, Glasgow, Scotland, 30 June -5 July, 2019.
+
+Tokito, S., **Nagashima, F.**, Hanaka, T. “Boosting Economic Competitiveness: The Industrial Clusters in Input-Output Networks”, The 27th International Input-Output Conference, Glasgow, Scotland, 30 June -5 July, 2019.
+
+### 2018
+
+**Nagashima, F.**, Nansai, K., Chatani, S., Kagawa, S., “Analyzing consumption-based health impacts associated with ambient air pollution in Asia”, The 13th Biennial International Conference on EcoBalance, Tokyo, Japan, 9–12 October.
+
+Yoshizawa, T., Kagawa, S., **Nagashima, F.**, “Determinants of Population Flows between Southeast and East Asian Countries and Their Environmental and Economic Impacts”, The 13th Biennial International Conference on EcoBalance, Tokyo, Japan, 9–12 October.
+
+**Nagashima, F.**, Nansai, K., Chatani, S., "Emission Sources, Attributable Mortalities and Supply Chain Structures of Ambient Air Pollution in Asia", World Social Science Forum 2018, Fukuoka, Japan, 25–28 September.
+
+Kito, M., Kagawa, S., **Nagashima, F.**, Shironitta, K., “Analyzing the CO 2 emissions associated with international flights of the Japanese airline industry with decomposition method”, World Social Science Forum 2018, Fukuoka, Japan, 25–28 September, 2018.
+
+ **Nagashima, F.**, Nansai, K., Chatani, S., Kagawa, S., “Analyzing the Asian supply chain structure of health impacts with PM 2.5 including secondary particle”, SETAC Europe 28th Annual Meeting, Rome, Italy, 13–17 May, 2018.
+
+### 2017
+
+**Nagashima, F.** “Analyzing Carbonaceous Aerosol Emissions in Asia using Endogenous Structural Paths Analysis”, The 25th International Input-Output Conference, Atlantic City, USA, 20-23 June.
+
+### 2016
+
+**Nagashima, F.**, Kagawa, S., Nansai, K., “Analyzing Air Pollution Hotspots within Asian Supply Chain Networks”, The 12th Biennial International Conference on EcoBalance, Kyoto, Japan, 3–6 October.
+
+ **Nagashima, F.**, Kagawa, S., Nansai, K., “Identifying Air Pollution Clusters within Asian Supply Chain Networks”, The 24th International Input-Output Conference, Seoul, Korea, 4-8 July.
+
+### 2015
+
+ **Nagashima, F.**, Shironitta, K., Kagawa, S., Nansai, K., “Structural Path Analysis of Air Pollutants Generated in Asian Countries”, The 7th International Conference on Life Cycle Management, Bordeaux, France, August 30–September 2.
+
+## Domestic conference presentations
+
+### 2026
+
+土居波瑠奈, 樋口将義, **永島史弥**, 重富陽介, 中石知晃「日本の家庭系食品ロスに伴う労働フットプリントの推計」, 『環境経済・政策学会2026年大会』, 大阪, 9月12日–9月13日.
+
+樋口将義, **永島史弥**, 前野啓太郎, 中石知晃「EUサプライチェーンにおけるロシア産エネルギー依存構造の解明」, 『環境経済・政策学会2026年大会』, 大阪, 9月12日–9月13日.
+
+上北裕翔, **永島史弥**「日本自動車産業のデジタル化に伴う付加価値分配構造と温室効果ガス排出構造の変化―OECD-ICIO表を用いた時系列分析―」, 『第21回日本LCA学会研究発表会』, 東京, 2026年3月3日–3月5日.
+
+### 2025
+
+高橋知眞, 時任翔平, **永島史弥**「インドにおけるGVC参加と労働市場格差の構造的分析」, 『第36回環太平洋産業連関分析学会』, 千葉, 2025年10月25日–10月26日.
+
+### 2023
+
+高橋知眞, 時任翔平, **永島史弥**「アフリカ地域のGVC参加における労働市場への影響と先進国の役割」, 『第34回環太平洋産業連関分析学会』, 東京, 2023年10月28日–10月29日.
+
+### 2022
+
+**永島史弥**, 時任翔平, 土中哲秀「中間財輸出に伴うライフサイクルCO2排出量の推定」, 『第17回日本LCA学会研究発表会』, オンライン, 2022年3月2日–3月4日.
+
+### 2021
+
+時任翔平, **永島史弥**, 土中哲秀「付加価値輸出の構造分解分析」, 『第32回環太平洋産業連関分析学会』, 東京, 10月30日–10月31日.
+
+土中哲秀, 時任翔平, **永島史弥**「サプライチェーンにおける位置を考慮した環境負荷分析 」, 『第32回環太平洋産業連関分析学会』, 東京, 10月30日–10月31日.
+
+中石知晃, **永島史弥**, 加河茂美, 南斉規介, 茶谷聡「データ包絡分析を用いた中国石炭火力発電所由来のPM2.5排出量削減に伴う早期死亡者数削減ポテンシャルの推計 」, 『第16回日本LCA学会研究発表会』, オンライン, 2021年3月3日–3月5日.
+
+### 2020
+
+中石知晃, **永島史弥**, 加河茂美「データ包絡分析を用いた中国石炭火力発電所由来のPM2.5排出量削減に伴う早期死亡者数・逸失労働収入改善ポテンシャルの推計」, 『環境経済・政策学会2020年大会』, オンライン, 2020年9月26日–9月27日.
+
+三苫春香, **永島史弥**, 加河茂美, 南斉規介, 時任翔平「インドの発電部門への需要が誘発する健康被害の推定とサプライチェーン分析 」, 『第15回日本LCA学会研究発表会』, 東京, 2020年3月10日–3月12日.
+
+**永島史弥**, 韓雅文, 茶谷聡, 金本圭一朗, 南斉規介「石炭火力発電所に由来する大気汚染物質の健康被害評価 」, 『第15回日本LCA学会研究発表会』, 東京, 2020年3月10日–3月12日.
+
+### 2019
+
+鬼頭みなみ, 加河茂美, **永島史弥**, 南斉規介「日本の航空会社の国際線運航に付随するCO 2の排出量に関する要因分解分析」, 『第30回環太平洋産業連関分析学会』, 福岡, 2019年11月2日–11月3日.
+
+**永島史弥**, 加河茂美, 南斉規介, 茶谷聡「中国の火力発電所由来の大気汚染物質に伴う健康被害の空間分布分析」, 『第14回日本LCA学会研究発表会』, 福岡, 2019年3月5日–3月7日.
+
+鬼頭みなみ, **永島史弥**, 白新田佳代子, 加河茂美「日本の航空会社の国際線運航に付随するCO 2の排出量に関する要因分解分析」, 『第14回日本LCA学会研究発表会』, 福岡, 2019年3月5日–3月7日.
+
+三苫春香, 加河茂美, **永島史弥**「インド国内におけるPM 2.5排出状況分析」, 『第14回日本LCA学会研究発表会』, 福岡, 2019年3月5日–3月7日.
+
+**永島史弥**,「アジアの産業連関サプライチェーンに付随する大気汚染物質の健康被害評価」,『九州大学エネルギーウィーク2019』, 福岡, 1月28－2月1日.
+
+### 2018
+
+時任翔平, 土中哲秀, **永島史弥**「産業連関のクラスター係数」, 『第29回環太平洋産業連関分析学会』, 愛知, 11月3日–11月4日.
+
+鬼頭みなみ, **永島史弥**, 白新田佳代子, 加河茂美「日本の航空会社の国際線に付随するライフサイクルCO 2排出量に関する要因分解分析」, 『第29回環太平洋産業連関分析学会』, 愛知, 11月3日–11月4日.
+
+**永島史弥**, 南斉規介, 茶谷聡「二次粒子を含めたPM 2.5による健康被害のサプライチェーン構造の解明」, 『第13回日本LCA学会研究発表会』, A1-21, 東京, 3月7日–3月9日.
+
+横井崚佑, 一杉佑貴, 田髙初奈, 武山健太郎, **永島史弥**, 水谷一平「日本LCA学会学生交流ネットワーク2017年度活動報告」, 『第13回日本LCA学会研究発表会』, P2-SCN, 東京, 3月7日–3月9日.
+
+松尾拓朗, **永島史弥**, 加河茂美「多地域産業連関分析からみる東南アジアにおける水利用の評価」, 『第13回日本LCA学会研究発表会』, P2-059, 東京, 3月7日–3月9日.
+
+### 2017
+
+**永島史弥**, 「構造分解分析における符号逆転問題」, 『第28回環太平洋産業連関分析学会』, 大阪, 10月21日–10月22日.
+
+**永島史弥**,「アジア地域における大気汚染の構造経路分析」,『九州大学教育改革シンポジウム』 2017年7月10.
+
+**永島史弥**, 加河茂美, 南斉規介, 「内生型構造経路分析を用いたアジア地域における炭素質エアロゾルの排出分析」, 『第12回日本LCA学会研究発表会』, D2-13, 茨城, 3月1日–3月3日.
+
+ **永島史弥**,「アジア地域における大気汚染の構造経路分析」,『九州大学エネルギーウィーク2017』, 福岡, 1月30－2月3日.
+
+### 2016
+
+**Nagashima, F.**, Kagawa, S., Nansai, K., “Identifying Critical Supply Chain Paths and Key Sectors for Mitigating PM 2.5 Mortality in Asia”, 『第27回環太平洋産業連関分析学会』, 高知, 10月22日–10月23日.
+
+### 2015
+
+**永島史弥**, 加河茂美, 南斉規介, 「アジア諸国における大気汚染の構造経路分析」, 『第26回環太平洋産業連関分析学会』, 東京, 10月31日–11月1日.
+
+白新田佳代子, **永島史弥**, 加河茂美, 南斉規介, 「アジア地域における貿易構造と大気汚染物質の関係分析」, 『第10回日本LCA学会研究発表会』, B1-08, 神戸, 3月9日–3月11日.
+

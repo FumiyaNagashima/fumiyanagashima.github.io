@@ -1,0 +1,65 @@
+---
+pagetitle: "Fumiya Nagashima | Environmental Economics"
+description: "Research on international trade, emissions and labour risks at Kindai University, Japan."
+---
+
+:::: {.hero}
+::: {.intro}
+[Environmental economics]{.tag}
+
+# Fumiya Nagashima
+
+**Associate Professor**  
+Faculty of Economics, Kindai University, Japan
+
+I study how trade connects the goods we buy to emissions, energy use and labour risks in the countries that produce them.
+
+[![](images/googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](images/orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [![](images/researchgate.svg){.profile-icon} ResearchGate](https://www.researchgate.net/profile/Fumiya-Nagashima-2){.profile-link} · [![](images/github.svg){.profile-icon} github](https://github.com/FumiyaNagashima){.profile-link} · [![](images/linkedin.png){.profile-icon} LinkedIn](https://jp.linkedin.com/in/fumiya-nagashima-154401160){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/?lang=en)
+
+nagashima [at] eco.kindai.ac.jp
+:::
+
+::: {.art}
+![](images/network.svg){fig-alt="Decorative illustration of interconnected supply chains"}
+:::
+::::
+
+## Selected research
+
+::::: {.tiles}
+::: {.tile}
+[01  /  Trade]{.tag}
+
+### [Emissions in intermediate goods exports](https://doi.org/10.1016/j.eneco.2025.108283)
+
+How do changes in production technology and demand downstream affect emissions along a supply chain?
+
+*Energy Economics* · 2025
+:::
+::: {.tile}
+[02  /  Food]{.tag}
+
+### [Grain and food security in Africa](https://doi.org/10.1016/j.egyr.2026.109103)
+
+How much energy does it take to supply grain, and what does that mean for food security?
+
+*Energy Reports* · 2026
+:::
+::: {.tile}
+[03  /  Labour]{.tag}
+
+### [Japan’s demand for manufactured goods](https://www.researchsquare.com/article/rs-10350693/v1)
+
+Where in the world do supply chains serving Japanese demand face forced labour risks?
+
+*Research Square* · Preprint
+:::
+:::::
+
+[All publications →](publications.qmd)
+
+## News
+
+**February 2027 · Scheduled**　[Global food demand and forced labour risks](talks.qmd) at the AARES Annual Conference in Melbourne.
+
+**2026 · Journal article**　[Domestic and imported energy embodied in grain consumption](https://link.springer.com/article/10.1007/s43621-026-04531-9) with T. Tanaka in *Discover Sustainability*.

@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+  render: ["*.qmd"]
+website:
+  title: Fumiya Nagashima
+  navbar:
+    background: "#102f40"
+    foreground: "#ffffff"
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: CV
+        href: cv.qmd
+      - text: 日本語
+        href: japanese.qmd
+  page-footer: "© Fumiya Nagashima · Kindai University"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    anchor-sections: false
+    grid:
+      body-width: 1020px
+      sidebar-width: 50px
+      margin-width: 210px

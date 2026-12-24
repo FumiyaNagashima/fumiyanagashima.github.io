@@ -1,0 +1,961 @@
+---
+title: "Publications"
+toc: true
+toc-depth: 2
+---
+
+```{=html}
+<style>
+.pub-entry{padding:1.2rem 0;border-bottom:1px solid #cddbd7}
+.pub-entry p{margin-bottom:.35rem}
+.pub-entry .pub-title{font-weight:650;font-size:1.09rem;line-height:1.45}
+.pub-entry .pub-title a{color:#153e50}
+.pub-entry .pub-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem;align-items:start}
+.pub-actions>details{display:contents}
+.pub-actions>details>summary,.pub-actions>a{order:0;cursor:pointer;font-size:.88rem;font-weight:600;line-height:1.6;padding:.28rem .7rem;border-radius:.4rem;border:1px solid #a0beb9;color:#08665e;text-decoration:none}
+.pub-actions>details[open]>summary,.pub-actions summary:hover,.pub-actions>a:hover{background:#daeee7}
+.pub-actions .pub-content{order:2;flex:0 0 100%;min-width:0;background:#edf4ef;padding:1rem;border-left:3px solid #207d71;overflow-wrap:anywhere}
+.pub-content pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+```
+
+## Refereed journal articles
+
+### 2026
+
+<div class="pub-entry" id="paper-1">
+
+<div class="pub-title">
+
+Hidden Labor Burdens in Supply Chains: Evidence from Expo 2025 Osaka-Kansai
+
+</div>
+
+Yamaguchi, G., Nakaishi, T., **Nagashima, F.** (2026)  
+*Economic Systems Research*, Provisionally accepted
+
+<div class="pub-actions">
+<details>
+<summary>Summary</summary>
+<div class="pub-content">
+
+The Osaka–Kansai Expo provides a case for tracing the work required by an event beyond its immediate suppliers.
+
+</div>
+</details>
+
+</div>
+</div>
+
+<div class="pub-entry" id="paper-2">
+
+<div class="pub-title">
+
+[Domestic and Imported Embodied Energy in Grain Consumption Across Countries at Different Income Levels Using Multiregional Input Output Analysis](https://link.springer.com/article/10.1007/s43621-026-04531-9)
+
+</div>
+
+Tanaka, T., **Nagashima, F.** (2026)  
+*Discover Sustainability*, vol. 7, 2090
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Despite growing interest in the food–energy nexus, limited attention has been paid to how the embodied energy intensity of grain consumption differs between domestically supplied and imported grain. This study employs a multi-regional input–output framework, combining the 2017 GTAP database with FAOSTAT food-balance data, to estimate grain-consumption energy intensity in 30 high-income and 30 low-income countries. Energy intensity is decomposed into six origin-specific components: domestic direct, domestic indirect, domestic transport, import direct, import indirect, and import transport energy. The results reveal marked differences in both the level and composition of energy intensity across income groups. High-income countries exhibit an average grain-consumption energy intensity of 1.27 TJ per 1,000 tons, compared with 0.64 TJ per 1,000 tons in low-income countries. Domestic direct and indirect energy components are generally larger in high-income countries, consistent with their greater reliance on mechanized and industrial-input-based production systems. By contrast, imported grain accounts for a relatively important share of embodied energy in many low-income countries. Transport-related energy represents 10.9% of total grain-consumption energy intensity in low-income countries, compared with 3.6% in high-income countries. The findings show that international trade does not uniformly increase national energy intensity. Its effect depends jointly on the import share, the difference between imported and domestic energy intensity, supplier-country production structures, and transport-related energy requirements. The origin-specific decomposition therefore provides a more precise basis for identifying whether national grain energy exposure arises primarily from domestic production, foreign production, or transportation. These results highlight the need for differentiated agricultural, sourcing, and logistics policies rather than uniform strategies based solely on import dependence or grain self-sufficiency.
+
+</div>
+</details>
+<a href="https://doi.org/10.1007/s43621-026-04531-9">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tanaka2026045319,
+  author = {Tanaka, T. and Nagashima, F.},
+  title = {{Domestic and Imported Embodied Energy in Grain Consumption Across Countries at Different Income Levels Using Multiregional Input Output Analysis}},
+  year = {2026},
+  journal = {Discover Sustainability},
+  volume = {7},
+  pages = {2090},
+  doi = {10.1007/s43621-026-04531-9}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-3">
+
+<div class="pub-title">
+
+[The Environmental Kuznets Curve Reconsidered: Assessing Direct and Indirect Energy Use in Global Grain Supply Chains](https://doi.org/10.1016/j.jenvman.2026.129896)
+
+</div>
+
+Tanaka, T., **Nagashima, F.**, Guven, M., Luo, P., Güloğlu, B., Erdal, F. (2026)  
+*Journal of Environmental Management*, vol. 408, 129896
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Previous production-based EKC studies in agriculture have largely ignored trade-embodied energy and indirect upstream burdens, risking misinterpretation of domestic decoupling as genuine progress rather than displacement. This study examines energy use in global grain supply chains across 39 countries from 1995 to 2021, using a multi-regional input–output (MRIO) framework to estimate direct on-farm and indirect upstream energy consumption—including energy embodied in imported grain—and method-of-moments quantile regression to capture distributional heterogeneity. Key findings include: (1) no inverted U-shaped EKC for direct energy use across any quantile, with intensity rising monotonically with income; (2) EKC-like patterns for indirect and total energy, but only in higher quantiles (Q6–Q9), suggesting selective decoupling in high-energy-consumption (typically high-income) countries via technological and structural change; and (3) a strong positive effect of calorie intake on energy use across all models, while renewable energy share and agricultural R&D show unexpected positive associations with indirect/total energy in upper quantiles, indicating rebound and supply-chain expansion effects. These results demonstrate that income growth and cleaner energy alone are insufficient for sustainable food systems. Policy priorities include: targeted on-farm regulations to break direct energy lock-in in middle-income countries; lifecycle and trade-aware instruments (e.g., carbon border adjustments) to address indirect energy leakage; demand-side measures to moderate calorie-driven pressure; and rebound-mitigating designs for renewable energy and R&D policies. Integrated reforms balancing production efficiency, consumption patterns, and global trade governance are urgently needed, particularly in low- and middle-income countries where food-system energy demand is accelerating rapidly.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.jenvman.2026.129896">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tanaka2026129896,
+  author = {Tanaka, T. and Nagashima, F. and Guven, M. and Luo, P. and Güloğlu, B. and Erdal, F.},
+  title = {{The Environmental Kuznets Curve Reconsidered: Assessing Direct and Indirect Energy Use in Global Grain Supply Chains}},
+  year = {2026},
+  journal = {Journal of Environmental Management},
+  volume = {408},
+  pages = {129896},
+  doi = {10.1016/j.jenvman.2026.129896}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-4">
+
+<div class="pub-title">
+
+[Grain Energy Intensity and Food Security in Africa](https://doi.org/10.1016/j.egyr.2026.109103)
+
+</div>
+
+**Nagashima, F.**, Tanaka, T. (2026)  
+*Energy Reports*, vol. 15, 109103
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+The past research on the connection between energy and food markets primarily depended on econometric approaches, arguing that fuel costs of logistics is a crucial determinant of food price in Africa. Very few studies provide a comprehensive analysis of food product energy intensity covering a wide range of developing countries. This study addresses these gaps by utilizing input-output (IO) models to estimate the energy intensity associated with domestically produced and imported grains across 43 African regions based on 2017 data from GTAP Database. Although the GTAP data are based on the 2017 base year—the most recent globally harmonized dataset available—we acknowledge the temporal limitation and interpret the results as reflecting structural patterns rather than short-term dynamics. This approach highlights regional vulnerabilities to rising energy costs and incorporates regression analysis to examine how energy intensity is linked to agricultural modernization. The main findings are: (1) transportation-related energy use in Africa is very low, challenging the common assumption that logistics costs drive food price fluctuations; (2) energy intensity is relatively high in North Africa, Gabon, and South Africa, but substantially lower in most other countries; (3) in many countries, domestic grain production requires little energy, while most energy use is embedded in imports, revealing external dependence; and (4) energy intensity is strongly associated with modernization factors such as fertilizer and pesticide use, irrigation, and agricultural capital stock. These results underscore the energy-intensive nature of agricultural modernization and its uneven distribution across the continent.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.egyr.2026.109103">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nagashima2026109103,
+  author = {Nagashima, F. and Tanaka, T.},
+  title = {{Grain Energy Intensity and Food Security in Africa}},
+  year = {2026},
+  journal = {Energy Reports},
+  volume = {15},
+  pages = {109103},
+  doi = {10.1016/j.egyr.2026.109103}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-5">
+
+<div class="pub-title">
+
+[Emission Transfers of Toxic Chemical Pollutants among NAFTA Countries: A Structural Change Approach](https://www.sciencedirect.com/science/article/pii/S0954349X26000226)
+
+</div>
+
+Kagawa, S., Tokito, S., Fujii, H., Okamoto, S., **Nagashima, F.** (2026)  
+*Structural Change and Economic Dynamics*, vol. 77, 327-344
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+This study develops a spatial structural decomposition analysis (SDA) to identify the drivers of toxic chemical emissions induced by global final demand. Focusing on the North American Free Trade Agreement (NAFTA) region, we analyze emissions of hundreds of toxic chemicals in the United States, Canada, and Mexico and examine whether trade growth from 2006 to 2014 increased regional emissions. The results reveal a rapid increase in the net transfer of toxic chemical emissions from the United States to Mexico, driven mainly by structural changes in bilateral trade. By 2014, these transfers accounted for 2.8 % of Mexico’s toxic chemical emissions triggered by global final demand. Critical pollution-intensive supply chain paths were identified, such as U.S. final consumption linked to paper manufacturing in Mexico. Strengthening the North American Agreement on Environmental Cooperation through greener cross-border supply chain governance is therefore recommended.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.strueco.2026.01.017">DOI ↗</a>
+<a href="https://research-er.jp/articles/view/153126">Press release ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Kagawa2026601017,
+  author = {Kagawa, S. and Tokito, S. and Fujii, H. and Okamoto, S. and Nagashima, F.},
+  title = {{Emission Transfers of Toxic Chemical Pollutants among NAFTA Countries: A Structural Change Approach}},
+  year = {2026},
+  journal = {Structural Change and Economic Dynamics},
+  volume = {77},
+  pages = {327--344},
+  doi = {10.1016/j.strueco.2026.01.017}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2025
+
+<div class="pub-entry" id="paper-6">
+
+<div class="pub-title">
+
+[Estimating the embodied carbon emissions and economic impacts of the EU carbon border adjustment mechanism and China's retaliatory measures](https://doi.org/10.1016/j.jenvman.2025.126209)
+
+</div>
+
+Tanaka, T., **Nagashima, F.** (2025)  
+*Journal of Environmental Management*, vol. 390, 126209
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+The European Union's Carbon Border Adjustment Mechanism (CBAM) aims to prevent carbon leakage by imposing tariffs on imports of carbon-intensive products. While previous studies have analyzed CBAM's effects using computable general equilibrium (CGE) models, they have primarily focused on direct emissions or emissions related to electricity consumption. Few have comprehensively accounted for upstream indirect emissions or explored the potential economic impacts of retaliatory tariffs by affected countries. This study addresses these gaps by estimating the embodied carbon emissions associated with exports to the EU, including Scope 1, Scope 2, and indirect emissions excluding electricity, using a multi-regional input-output (MRIO) framework based on the GTAP database. A global CGE model is then employed to simulate the economic impacts of CBAM under various carbon price scenarios and to assess the effects of possible retaliatory tariffs by China. The results reveal that while CBAM effectively reduces carbon leakage, it imposes substantial economic burdens on exporting countries, particularly when indirect emissions are fully considered. Retaliatory tariffs by China further exacerbate these economic impacts, highlighting the risk of trade conflicts. These findings suggest that policymakers should design CBAM in a manner that accounts for embodied emissions while also considering cooperative mechanisms to mitigate potential trade tensions and ensure a fair and effective global climate policy framework.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.jenvman.2025.126209">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tanaka2025126209,
+  author = {Tanaka, T. and Nagashima, F.},
+  title = {{Estimating the embodied carbon emissions and economic impacts of the EU carbon border adjustment mechanism and China's retaliatory measures}},
+  year = {2025},
+  journal = {Journal of Environmental Management},
+  volume = {390},
+  pages = {126209},
+  doi = {10.1016/j.jenvman.2025.126209}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-7">
+
+<div class="pub-title">
+
+[Identifying the driving forces of embodied emissions from intermediate goods export](https://doi.org/10.1016/j.eneco.2025.108283)
+
+</div>
+
+**Nagashima, F.**, Tokito, S., Hanaka, T. (2025)  
+*Energy Economics*, vol. 143, 108283
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+This study investigates the changes in CO2 emissions associated with intermediate exports in Japan, China, the US, and Europe from 2000 to 2021. Using a novel structural decomposition analysis (SDA) framework, we analyze the impact of intermediate goods trade structures on emissions amidst globalization, slowbalization, the COVID-19 pandemic, and geopolitical shifts. Our analysis highlights that emissions embodied in exports significantly vary by region and period. China has the highest emissions due to rapid industrial growth, while developed regions like Japan, the US, and Europe show different trends. The sectoral analysis identifies manufacturing industries as key contributors to intermediate goods export emissions. Meanwhile, SDA shows that technological improvements generally reduce emissions, and final demand and trade effects increase them. The findings emphasize the need for coordinated efforts to address the environmental impacts of globalization, and the importance of future research to refine emission accounting models and explore the effects of emerging economic trends on global carbon emissions.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.eneco.2025.108283">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nagashima2025108283,
+  author = {Nagashima, F. and Tokito, S. and Hanaka, T.},
+  title = {{Identifying the driving forces of embodied emissions from intermediate goods export}},
+  year = {2025},
+  journal = {Energy Economics},
+  volume = {143},
+  pages = {108283},
+  doi = {10.1016/j.eneco.2025.108283}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="value-added-2025">
+
+<div class="pub-title">
+
+[Changes in Domestic Value Added from Exports: A Structural Decomposition Approach](https://doi.org/10.1080/17421772.2024.2385094)
+
+</div>
+
+Tokito, S., **Nagashima, F.**, Hanaka, T. (2025)  
+*Spatial Economic Analysis*, vol. 20(3), pp.442-456
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Participation in global value chains (GVCs) can help countries achieve productivity growth and increase the domestic value added (DVA) through the allocation of production processes. Therefore, identifying the factors within the GVC (value added productivity, export share, backward and forward linkage of them, and economic scale) that help countries reveals key considerations in economic policy-making for DVA production contribution. We developed a new structural decomposition analysis that decomposes time-series changes of export-related DVA into five effects and empirically analysed Japan’s economy between 2000–2014. The results show that the domestic supply chain and share of intermediate export goods negatively impacted Japan’s DVA. We found that Japan’s exports triggered expansion in the downstream markets of emerging nations, like China, and high-technology industries are key to GVC growth.
+
+</div>
+</details>
+<a href="https://doi.org/10.1080/17421772.2024.2385094">DOI ↗</a>
+<a href="#value-added-2022">Working paper (2022)</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tokito2025385094,
+  author = {Tokito, S. and Nagashima, F. and Hanaka, T.},
+  title = {{Changes in Domestic Value Added from Exports: A Structural Decomposition Approach}},
+  year = {2025},
+  journal = {Spatial Economic Analysis},
+  volume = {20},
+  number = {3},
+  pages = {442--456},
+  doi = {10.1080/17421772.2024.2385094}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2024
+
+<div class="pub-entry" id="paper-9">
+
+<div class="pub-title">
+
+[Identifying critical transmission sectors by a new approach: Intermediate-based accounting](https://doi.org/10.1016/j.jclepro.2023.140487)
+
+</div>
+
+Tokito, S., **Nagashima, F.**, Hanaka, T. (2024)  
+*Journal of Cleaner Production*, vol. 435, 140487
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Identifying transmission sectors that may not be revealed by existing indicators, such as production-based emission (PBE) and consumption-based emission (CBE) accounting, is significant in emission reduction policies and provides insights into novel opportunities for companies and industries to reduce emissions. This study proposed an intermediate-based emission (IBE) accounting approach that considers indirect emissions from intermediate goods production and a case study was conducted using Exiobase 3.8. The highest IBE sector was ‘basic iron’ (1131 Mt-CO2), and the sector’s IBE was higher than its PBE (1052 Mt-CO2). Additionally, the material sector, such as aluminum products (326 Mt-CO2), was identified as a key transmission sector, although PBE (21 Mt-CO2) and CBE (3 Mt-CO2) of the sector is very low. In addition, IBEs were observed to be closely related to overall supply chain emissions in Germany, Japan, and Asia, and cooperation is required to reduce the emissions. The method enables approaching supply chains with large emissions from three perspectives (production-, consumption-, and intermediate-based accounting) and exploration of the emission reduction responsibilities of the three key sectors. The utility and discussion of the approach are consistent with Scope 3 emissions and facilitate fair allocation of emission reduction responsibilities to a larger number of countries and industries.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.jclepro.2023.140487">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tokito2024140487,
+  author = {Tokito, S. and Nagashima, F. and Hanaka, T.},
+  title = {{Identifying critical transmission sectors by a new approach: Intermediate-based accounting}},
+  year = {2024},
+  journal = {Journal of Cleaner Production},
+  volume = {435},
+  pages = {140487},
+  doi = {10.1016/j.jclepro.2023.140487}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2023
+
+<div class="pub-entry" id="paper-10">
+
+<div class="pub-title">
+
+[Structural attribution of emissions along the global supply chain and implication for climate policy](https://onlinelibrary.wiley.com/doi/10.1111/jiec.13428)
+
+</div>
+
+Tokito, S., Hanaka, T., **Nagashima, F.** (2023)  
+*Journal of Industrial Ecology*, vol. 27(6), pp.1488-1499
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+To develop and implement effective policies to mitigate climate change, it is important to understand the emission profile of sectors that comprise the network of global supply chains. Focusing on the relationship between sectors’ positions in the global supply chain, this study develops a structural position analysis framework based on input–output analysis. Our framework reveals the highest-priority sectors and transactions, and the best strategies for CO2 emission reduction in the global supply chain. The strategies identified focus on cross-border transactions and highlight the need for inter-sectoral and international collaboration. The results indicate that the United States and China have different priorities and characteristics (even vis-à-vis the same industry), and that joint emission reduction policies should be coordinated to take advantage of each country's emission reduction potential. Our findings suggest that, in the United States and Europe, policies to promote the reduction of direct emissions from production of goods for exports through carbon taxes are important. Contrarily, in Asian countries, carbon emissions originate mainly from intermediate goods trades, suggesting the need for mandatory life cycle assessment reporting and emissions disclosure. Our analytical framework thus proposes specific policies that could effectively reduce specific sectors' and transactions’ carbon footprints.
+
+</div>
+</details>
+<a href="https://doi.org/10.1111/jiec.13428">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Tokito2023c13428,
+  author = {Tokito, S. and Hanaka, T. and Nagashima, F.},
+  title = {{Structural attribution of emissions along the global supply chain and implication for climate policy}},
+  year = {2023},
+  journal = {Journal of Industrial Ecology},
+  volume = {27},
+  number = {6},
+  pages = {1488--1499},
+  doi = {10.1111/jiec.13428}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-11">
+
+<div class="pub-title">
+
+[Quantifying the health benefits of improving environmental efficiency: A case study from coal power plants in China](https://doi.org/10.1016/j.eneco.2023.106672)
+
+</div>
+
+Nakaishi, T., **Nagashima, F.**, Kagawa, S., Nansai, K., Chatani, S. (2023)  
+*Energy Economics*, vol. 121, 106672
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+It is unclear whether improving the environmental efficiency (output per input) of coal power plants mitigate premature deaths due to air pollution. This study proposed an interdisciplinary framework based on a frontier method to quantify the health benefits of improving the environmental efficiency of power plants. A case study based on the input and output data of 316 coal power plants in China in 2010 was conducted to verify the functionality of the proposed framework. The main findings were as follows: (1) the environmental efficiency improvement of power plants can play an important role in mitigating health hazards caused by air pollutants; (2) the mitigation potential of premature deaths has spatial variations; and (3) the emission reduction potential of air pollutants is not correlated with the mitigation potential of premature death at the provincial level. These results highlight the importance of understanding the regional potential for health hazard mitigation as well as the crucial need to implement suitable policies for improving environmental efficiency.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.eneco.2023.106672">DOI ↗</a>
+<a href="https://research-er.jp/articles/view/121601">Press release ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nakaishi2023106672,
+  author = {Nakaishi, T. and Nagashima, F. and Kagawa, S. and Nansai, K. and Chatani, S.},
+  title = {{Quantifying the health benefits of improving environmental efficiency: A case study from coal power plants in China}},
+  year = {2023},
+  journal = {Energy Economics},
+  volume = {121},
+  pages = {106672},
+  doi = {10.1016/j.eneco.2023.106672}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2022
+
+<div class="pub-entry" id="paper-12">
+
+<div class="pub-title">
+
+[Spatial Autocorrelation Analysis of the Environmental Efficiency of Coal-Fired Power Plants in China](https://link.springer.com/article/10.1007/s10098-022-02310-4)
+
+</div>
+
+Nakaishi, T., **Nagashima, F.**, Kagawa, S. (2022)  
+*Clean Technologies and Environmental Policy*, vol. 24, pp.2177-2192
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Although many studies have analyzed the environmental efficiency of coal-fired power plants in China with the aim of reducing CO2 emissions, there has been much less focus on the locations of the plants and their spatial pattern. In this study, we investigate the spatial dependence of environmental efficiency for coal-fired power plants in China from 2002 to 2011. We apply an integrated framework of data envelopment analysis and spatial autocorrelation analysis. We deduce the following three main findings from our empirical analysis: (1) the overall environmental efficiency of power plants increased during the study period, and the gap between the environmental efficiency of coastal and inland areas was reduced; (2) there is a positive spatial autocorrelation among the environmental efficiency levels of coal-fired power plants in China, and this spatial agglomeration has increased annually; and (3) high-efficiency power plants are spatially clustered in coastal areas while low-efficiency power plants are clustered in inland areas. Based on these findings, we conclude that cooperation among neighboring power plant managers is crucial to achieving effective environmental efficiency improvements, and that central and local governments should facilitate knowledge and technology spillover among the power plants.
+
+</div>
+</details>
+<a href="https://doi.org/10.1007/s10098-022-02310-4">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nakaishi2022023104,
+  author = {Nakaishi, T. and Nagashima, F. and Kagawa, S.},
+  title = {{Spatial Autocorrelation Analysis of the Environmental Efficiency of Coal-Fired Power Plants in China}},
+  year = {2022},
+  journal = {Clean Technologies and Environmental Policy},
+  volume = {24},
+  pages = {2177--2192},
+  doi = {10.1007/s10098-022-02310-4}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2021
+
+<div class="pub-entry" id="paper-13">
+
+<div class="pub-title">
+
+[Critical Supply Chains for Mitigating PM2.5 Emission-related Mortalities in India](https://www.nature.com/articles/s41598-021-91438-2)
+
+</div>
+
+Mitoma, H., **Nagashima, F.**, Kagawa, S., Nansai, K. (2021)  
+*Scientific Reports*, 11, 11914
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Air pollution and its health-related effects are a major concern globally, and many people die from air pollution-related diseases each year. This study employed a structural path analysis combined with a health impact inventory database analysis to estimate the number of consumption-based PM2.5 emission-related deaths attributed to India’s power supply sector. We identified critical supply chain paths for direct (production) electricity use and indirect (consumption) use. We also considered both domestic and foreign final demand and its effect on PM2.5 emission-related deaths. Several conclusions could be drawn from our results. First, the effect of indirect electricity usage on PM2.5 emission-related deaths is approximately four times larger than that for direct usage. Second, a large percentage of pollution-related deaths can be attributed to India’s domestic final demand usage; however, electricity usage in the intermediate and final demand sectors is inextricably linked. Third, foreign final demand sectors from the Middle East, the USA, and China contribute indirectly toward PM2.5 emission-related deaths, specifically in the rice export supply chain. The results show that the Indian government should implement urgent measures to curb electricity use in rice supply chains in order to reduce the number of PM2.5 emission-related deaths.
+
+</div>
+</details>
+<a href="https://doi.org/10.1038/s41598-021-91438-2">DOI ↗</a>
+<a href="https://research-er.jp/articles/view/100099">Press release ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Mitoma2021914382,
+  author = {Mitoma, H. and Nagashima, F. and Kagawa, S. and Nansai, K.},
+  title = {{Critical Supply Chains for Mitigating PM2.5 Emission-related Mortalities in India}},
+  year = {2021},
+  journal = {Scientific Reports},
+  volume = {11},
+  pages = {11914},
+  doi = {10.1038/s41598-021-91438-2}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2020
+
+<div class="pub-entry" id="paper-14">
+
+<div class="pub-title">
+
+[Drivers of CO2 Emissions in International Aviation: The Case of Japan](https://iopscience.iop.org/article/10.1088/1748-9326/ab9e9b)
+
+</div>
+
+Kito, M., **Nagashima, F.**, Kagawa, S., Nansai, K. (2020)  
+*Environmental Research Letters*, 15, 104036
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+We estimated the CO2 emissions produced by more than 40 000 international flights associated with Japan’s two major airlines (Japan Airlines and All Nippon Airways), and identified the drivers for these CO2 emissions using an index decomposition analysis conducted between 2005 and 2015. The results showed that introducing the more fuel-efficient Boeing 787 led to CO2 emission reductions of 1.3 million tons by the two companies. However, these reductions were canceled out by the total number of flights and distances per passenger attributable to the airlines’ operations. We conclude that the environmental and business strategy of introducing greener aircraft with better fuel efficiency was insufficient for mitigating aircraft emissions’ effects on climate.
+
+</div>
+</details>
+<a href="https://doi.org/10.1088/1748-9326/ab9e9b">DOI ↗</a>
+<a href="https://research-er.jp/articles/view/90101">Press release ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Kito2020ab9e9b,
+  author = {Kito, M. and Nagashima, F. and Kagawa, S. and Nansai, K.},
+  title = {{Drivers of CO2 Emissions in International Aviation: The Case of Japan}},
+  year = {2020},
+  journal = {Environmental Research Letters},
+  volume = {15},
+  pages = {104036},
+  doi = {10.1088/1748-9326/ab9e9b}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-15">
+
+<div class="pub-title">
+
+[Affluent countries inflict inequitable mortality and economic loss on Asia via PM2.5 emissions](https://www.sciencedirect.com/science/article/pii/S0160412019316691)
+
+</div>
+
+Nansai, K., Tohno, S., Chatani, S., Kanemoto, K., Kurogi, M., Fujii, Y., Kagawa, S., Kondo, Y., **Nagashima, F.**, Takayanagi, W., Lenzen, M. (2020)  
+*Environment International*, 134, 105238
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+This research sets out to quantify the mortality and economic loss in individual Asian countries caused by the PM2.5 emissions induced by the consumption of the world’s five highest-consuming countries (US, China, Japan, Germany, UK). In 2010 alone, the economic impact of these five countries’ consumption caused a loss of almost 45 billion US dollars due to the premature deaths of more than 1 million people in Asia, including 15 thousand children younger than 5 years old. The percentage ratio of economic loss to value-added driven by consumers via trade differed greatly among the impacted countries. For the US, the highest percentage loss was 4.1% in Laos, followed by 2.0% in Bangladesh, both markedly higher than the figures for the more developed countries, such as 0.21% for Japan and 0.18% for Korea. This reflects the inequitable value chain existing between consumer countries and impacted countries, and implies that developing countries are obtaining value-added in exchange for unintentionally increased health risks, delaying their development and potentially creating a vicious circle that hinders much-needed improvements in areas like poverty reduction and public health. This inequitable situation needs to be redressed through introduction of clean energy and other types of technological assistance to help achieve United Nations Sustainable Development Goals 7, 10 and 13. Such as move is essential if premature infant deaths are to be curtailed.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.envint.2019.105238">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nansai2020105238,
+  author = {Nansai, K. and Tohno, S. and Chatani, S. and Kanemoto, K. and Kurogi, M. and Fujii, Y. and Kagawa, S. and Kondo, Y. and Nagashima, F. and Takayanagi, W. and Lenzen, M.},
+  title = {{Affluent countries inflict inequitable mortality and economic loss on Asia via PM2.5 emissions}},
+  year = {2020},
+  journal = {Environment International},
+  volume = {134},
+  pages = {105238},
+  doi = {10.1016/j.envint.2019.105238}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2019
+
+<div class="pub-entry" id="paper-16">
+
+<div class="pub-title">
+
+[Sources of China’s Fossil Energy Use Change](https://www.mdpi.com/1996-1073/12/4/699)
+
+</div>
+
+Han, Y., Kagawa, S., **Nagashima, F.**, Nansai, K. (2019)  
+*Energies*, 12, 699
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Technology improvement related to energy conservation and energy mix low-carbonization is a critical approach for tackling global warming in China. Therefore, we attempt to identify the technology factors of China’s energy consumption change between 2007 and 2012, when China’s economy started slowing. This study proposes a new refined structural decomposition analysis (SDA) based on a hybrid multi-regional input–output (MRIO) model. The technology factors are expressed through the energy input level effect, energy composition effect, and non-energy input effect. We find that the energy level effect was the primary driver for energy reduction, saving 1205 million tonnes of standard coal equivalent (Mtce) of energy, while 520 Mtce was offset by energy composition and non-energy input effects. The sector analysis shows that the energy input level, energy composition, and non-energy input effects of electricity, the chemical industry, and metallurgy are noteworthy. In addition, the sector contribution to energy-use change, by province, related to the three effects, is also studied. From these results, we propose policy suggestions for further energy saving, in order to achieve China’s energy target through technology improvements by the higher priority contributors identified.
+
+</div>
+</details>
+<a href="https://doi.org/10.3390/en12040699">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Han2019040699,
+  author = {Han, Y. and Kagawa, S. and Nagashima, F. and Nansai, K.},
+  title = {{Sources of China’s Fossil Energy Use Change}},
+  year = {2019},
+  journal = {Energies},
+  volume = {12},
+  pages = {699},
+  doi = {10.3390/en12040699}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2018
+
+<div class="pub-entry" id="paper-17">
+
+<div class="pub-title">
+
+[The sign reversal problem in structural decomposition analysis](https://www.sciencedirect.com/science/article/pii/S014098831830152X)
+
+</div>
+
+**Nagashima, F.** (2018)  
+*Energy Economics*, vol.72, pp.307-312
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+A structural decomposition analysis (SDA) based on the input-output model disaggregates fluctuations in the total factor budget into shifts in its determinants. The essence of SDA is its ability to quantify the critical factors that contribute to changes in phenomena. However, it is well-known that various uncertainties are manifest in input-output datasets and SDA results may be vulnerable to substantive biases including erroneous sign reversals. This study employs Monte Carlo simulations and investigates this sign reversal problem. The simulations reveal instability in the decomposition results, particularly the effects of the intensity term and the economic structure term. In contrast, the decomposition effect of the final demand term is relatively insusceptible in this regard.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.eneco.2018.04.027">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nagashima2018804027,
+  author = {Nagashima, F.},
+  title = {{The sign reversal problem in structural decomposition analysis}},
+  year = {2018},
+  journal = {Energy Economics},
+  volume = {72},
+  pages = {307--312},
+  doi = {10.1016/j.eneco.2018.04.027}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="paper-18">
+
+<div class="pub-title">
+
+[Critical structural paths of residential PM2.5 emissions within the Chinese provinces](https://www.sciencedirect.com/science/article/pii/S0140988318300410)
+
+</div>
+
+**Nagashima, F.** (2018)  
+*Energy Economics*, vol.70, pp.465-471
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Consumption-based approach has provided beneficial information for understanding the key industries driving the huge life-cycle PM2.5 emissions. However, the residential sector, which is the largest emitter of carbonaceous aerosols in China, has been treated exogenously and neglected in the context of consumption-based thinking. This study aims to extend the endogenous input-output system by incorporating residential PM2.5 emissions in China into the consumption → production → income process. I find that households engaged in high income industries such as “other services”, “agriculture” and “construction” in Sichuan, Shangdong, Guangxi and Anhui mainly contributed their own residential PM2.5 emissions. Furthermore, the final demand of urban areas for construction, transport equipment and agriculture drove rural areas' residential emissions through production of commodities such as nonmetal products, coal mining, agriculture, and metallurgy.
+
+</div>
+</details>
+<a href="https://doi.org/10.1016/j.eneco.2018.01.033">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nagashima2018801033,
+  author = {Nagashima, F.},
+  title = {{Critical structural paths of residential PM2.5 emissions within the Chinese provinces}},
+  year = {2018},
+  journal = {Energy Economics},
+  volume = {70},
+  pages = {465--471},
+  doi = {10.1016/j.eneco.2018.01.033}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2017
+
+<div class="pub-entry" id="paper-19">
+
+<div class="pub-title">
+
+[Identifying critical supply chain paths and key sectors for mitigating primary carbonaceous PM2.5 mortality in Asia](https://www.tandfonline.com/doi/abs/10.1080/09535314.2016.1266992?journalCode=cesr20)
+
+</div>
+
+**Nagashima, F.**, Kagawa, S., Suh, S., Nansai, K., Moran, D. (2017)  
+*Economic Systems Research*, vol.29(1), pp. 105–123
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Total mortality attributable to PM2.5 is highest in the Asian domain, estimated as 2.3 million deaths annually. We apply consumption-based accounting to identify the key sectors responsible for primary carbonaceous PM2.5 mortality. The study combines an input–output model with an atmospheric transport model and fully links consumer demand to final pollutant fate and health impact. We find the following: (1) considering atmospheric transport changes the distribution of demand-induced impact as compared to conventional emissions footprinting, (2) the supply chain paths with the greatest impact on PM2.5-induced human health problems in the region are centered around agricultural technologies in China, and (3) the transportation sector of China plays a major role in the supply chain paths that generate relatively large impacts on human health. We conclude that Japan is responsible for PM2.5 mortality in Asia and should take leadership in changing key high-priority technologies and critical supply chain paths into greener ones.
+
+</div>
+</details>
+<a href="https://doi.org/10.1080/09535314.2016.1266992">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@article{Nagashima2017266992,
+  author = {Nagashima, F. and Kagawa, S. and Suh, S. and Nansai, K. and Moran, D.},
+  title = {{Identifying critical supply chain paths and key sectors for mitigating primary carbonaceous PM2.5 mortality in Asia}},
+  year = {2017},
+  journal = {Economic Systems Research},
+  volume = {29},
+  number = {1},
+  pages = {105--123},
+  doi = {10.1080/09535314.2016.1266992}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+## Working papers
+
+### 2026
+
+<div class="pub-entry" id="paper-20">
+
+<div class="pub-title">
+
+[Forced Labour Risk Footprints of Japan’s Final Demand for Manufactured Products](https://www.researchsquare.com/article/rs-10350693/v1)
+
+</div>
+
+**Nagashima, F.** (2026)  
+*Research Square*, Preprint
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+Global production networks have made labour conditions in upstream supply chains increasingly difficult to observe. We estimate the forced labour risk footprint associated with Japan's final demand for manufactured products in 2021 using a multi-regional input-output (MRIO) model. Japan's manufacturing final demand is linked to approximately 51,000 worker-equivalents of privately-imposed forced labour risk globally, and the ten largest supplier countries account for roughly three-quarters of this total, led by emerging Asian economies such as China, India, and Indonesia. Food, electronics, and apparel are the main risk domains. Gender patterns vary more by country than by sector. The same broad sectors are male-dominated in some supplier economies and female-dominated in others, and after accounting for the manufacturing scope, Japanese demand shows no systematic aggregate gender skew. Income-group results show that Japan's demand is disproportionately linked to middle-income countries with higher forced labour intensities, consistent with a social-risk interpretation of unequal exchange. The results support risk-based, multi-tier human-rights due diligence and provide a consumption-based indicator relevant to SDG 5, SDG 8.7, and SDG 12.
+
+</div>
+</details>
+<a href="https://doi.org/10.21203/rs.3.rs-10350693/v1">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@misc{Nagashima2026v1,
+  author = {Nagashima, F.},
+  title = {{Forced Labour Risk Footprints of Japan’s Final Demand for Manufactured Products}},
+  year = {2026},
+  howpublished = {Research Square},
+  note = {Preprint},
+  doi = {10.21203/rs.3.rs-10350693/v1}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+### 2022
+
+<div class="pub-entry" id="paper-21">
+
+<div class="pub-title">
+
+[Carbon Footprint Analysis Based on the Structural Position in the Global Supply-Chain Networks](https://doi.org/10.2139/ssrn.4113601)
+
+</div>
+
+Tokito, S., Hanaka, T., **Nagashima, F.** (2022)  
+*SSRN*, Working paper
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+For developing fair and effective policies to mitigate climate change, it is important to understand the characteristics of sectors constituting the global supply chain network and implement policies that consider these characteristics. Production, consumption, and betweenness-based emissions identify the large emitters, the larger final consumers indirectly contributing to larger emissions, and critical transmitters, respectively. However, the three emission accounting methods are independent and have distinct criteria, and cannot compare the specific characteristics each sector has. Focusing on the structural position of sectors in the global supply chains, this study develops the attribution analysis framework for inter-sector transactions which allows us to reveal the characteristics of sectors and transactions and visualize their interconnections within the complex supply chain network. We also apply the attribution analysis of each sector and transaction to a multi-regional IO table and clarify emission attributions of key sectors and transactions to elucidate the best strategies for CO2 emission reduction in the global supply chain. Our results show that the transaction from the Chinese basic iron to the Chinese fabricated metal production has production-oriented characteristics and would reduce CO2 emission effectively through the adoption of renewable energies in the Chinese basic iron sector. Furthermore, the transaction from the Chinese basic iron sector to the Chinese motor vehicle sector would require the Chinese construction sector to reduce its life-cycle CO2 by changing its input structure. Our analytical framework thus proposes specific policies that could effectively reduce specific sectors and transactions’ carbon footprint.
+
+</div>
+</details>
+<a href="https://doi.org/10.2139/ssrn.4113601">DOI ↗</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@misc{Tokito2022113601,
+  author = {Tokito, S. and Hanaka, T. and Nagashima, F.},
+  title = {{Carbon Footprint Analysis Based on the Structural Position in the Global Supply-Chain Networks}},
+  year = {2022},
+  howpublished = {SSRN},
+  note = {Working paper},
+  doi = {10.2139/ssrn.4113601}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+
+<div class="pub-entry" id="value-added-2022">
+
+<div class="pub-title">
+
+[Changes in Domestic Value Added from Exports: A Structural Decomposition Approach](https://doi.org/10.2139/ssrn.4057270)
+
+</div>
+
+Tokito, S., **Nagashima, F.**, Hanaka, T. (2022)  
+*SSRN*, Working paper
+
+<div class="pub-actions">
+<details>
+<summary>Abstract</summary>
+<div class="pub-content">
+
+This study focuses on the time series analysis of and factors influencing the export-related domestic value added (DVA) in Japan. We redefine the indicators of DVA associated with the intermediate and final goods exports to incorporate the analysis of the participation and position of the global value chain (GVC) in the decomposition analysis. We also develop a structural decomposition analysis (SDA) for the indicators, considering the relationship between the value added and input coefficients, and empirically analyze Japan’s economy using the indicators, SDA, and World Input–Output Tables for 2000–2014. The results show that the export-related DVA increase in the computer and automotive manufacturing industries. Japan’s export triggers expansion in downstream markets of China, Taiwan, and Mexico. China, Korea, and Taiwan are important trade partners, and high technology industries are key to GVC growth. This study recommends developing supply chain strategies and trade rules considering these countries and industries.
+
+</div>
+</details>
+<a href="https://doi.org/10.2139/ssrn.4057270">DOI ↗</a>
+<a href="#value-added-2025">Journal article (2025)</a>
+<details>
+<summary>BibTeX</summary>
+<div class="pub-content">
+
+```bibtex
+@misc{Tokito2022057270,
+  author = {Tokito, S. and Nagashima, F. and Hanaka, T.},
+  title = {{Changes in Domestic Value Added from Exports: A Structural Decomposition Approach}},
+  year = {2022},
+  howpublished = {SSRN},
+  note = {Working paper},
+  doi = {10.2139/ssrn.4057270}
+}
+```
+
+</div>
+</details>
+</div>
+</div>
+

@@ -1,0 +1,29 @@
+---
+title: Research
+---
+
+I use multi-regional input–output models to trace goods and services across borders. Structural decomposition helps identify what drives changes over time. For policy scenarios, I also use computable general equilibrium models.
+
+## Trade and emissions
+
+A component can cross several borders before reaching its final buyer. I examine how changes in upstream production and downstream demand shape the emissions embodied in these intermediate exports.
+
+[Intermediate goods and emissions](https://doi.org/10.1016/j.eneco.2025.108283) · [Value added in exports](https://doi.org/10.1080/17421772.2024.2385094)
+
+## Climate policy
+
+How might the EU’s carbon border adjustment mechanism change trade, emissions and economic welfare? Our work considers how trading partners’ responses shape these effects.
+
+[EU carbon border adjustment and China’s response](https://doi.org/10.1016/j.jenvman.2025.126209)
+
+## Labour risks
+
+I trace potential exposure to forced labour through the production of manufactured goods and food. These estimates describe risks associated with demand. They cannot identify individual workers or establish violations at specific firms.
+
+[Manufacturing in Japan’s footprint](https://www.researchsquare.com/article/rs-10350693/v1) · [Food supply chains](talks.qmd)
+
+## Energy and food security
+
+Grain reaches consumers through domestic production and imports. We compare the energy required along these routes across countries and income groups.
+
+[Food security in Africa](https://doi.org/10.1016/j.egyr.2026.109103) · [Global grain supply chains](https://doi.org/10.1016/j.jenvman.2026.129896)

@@ -1,0 +1,22 @@
+body{color:#183848;background:#fafaf6;font-family:system-ui,"Yu Gothic",sans-serif;line-height:1.74}
+.navbar{padding:1rem 4vw}.navbar-title,h1,h2,.tile h3{font-family:Georgia,"Yu Mincho",serif}
+.navbar-title{font-size:1.44rem}.navbar .nav-link{color:#f3f6f5;padding-inline:12px!important}.navbar .nav-link.active{color:#8ce2cf}
+main a{color:#066861;text-underline-offset:4px;text-decoration-thickness:1px}main a:hover{color:#963c1a}
+h1{font-size:clamp(2rem,4vw,3.6rem);font-weight:400}h2{font-size:1.9rem;border-color:#becfc9;padding-bottom:.55rem}
+.hero,.tiles{display:grid;gap:1.4rem}.hero{grid-template-columns:1.45fr 1fr;align-items:center;padding:2rem 0 1rem}
+.hero h1{margin:0 0 1rem;line-height:1.04}.intro p{max-width:53ch}.intro p:last-child{font-size:.91rem}
+.art img{width:100%}.art p{margin:0}.tag{color:#126c63;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em}
+.tiles{grid-template-columns:repeat(3,1fr);margin:1.5rem 0}
+.tile{padding:1.2rem;background:#e9f0eb;border-top:3px solid #197969;display:flex;flex-direction:column;font-size:.94rem}
+.tile:nth-child(2){background:#f4eee3;border-color:#b56232}.tile h3{font-size:1.42rem;margin:0 0 1rem}.tile h3 a{color:#14384a;text-decoration:none}.tile h3 a:hover{text-decoration:underline}.tile p:last-child{margin:auto 0 0;font-size:.85rem}
+main{overflow-wrap:anywhere}main section.level3>p{padding:.75rem 0;border-bottom:1px solid #dae1dc}
+@media(max-width:800px){.tiles,.hero{grid-template-columns:1fr}.art{display:none}.hero{padding:0}.navbar{padding:.65rem 0}.navbar-title{font-size:1.12rem}}
+
+/* Profile icons and publication summaries */
+.profile-link{display:inline-flex;gap:.38rem;align-items:center;vertical-align:middle}
+.profile-icon{width:1.0rem;height:1.0rem}
+main:has(details.paper) section.level3>p{border:0;margin:0;padding-bottom:.4rem}
+details.paper{padding-bottom:1rem;margin-bottom:.45rem;border-bottom:1px solid #d5e0db}
+details.paper summary{cursor:pointer;color:#066861;font-size:.9rem;font-weight:600;padding:.2rem .75rem;border:1px solid #a5c9bf;border-radius:.4rem;width:fit-content}
+details.paper summary:hover,details.paper[open] summary{background:#e0f1ec}
+details.paper p{margin:.7rem 0 0;border-left:3px solid #258577;background:#edf4ef;padding:.8rem 1rem;font-size:.95rem}

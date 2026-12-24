@@ -1,0 +1,33 @@
+---
+title: Curriculum vitae
+---
+
+## Academic appointments
+
+**2022–present**　Associate Professor, Faculty of Economics, Kindai University
+
+**2021–2022**　Lecturer, Kindai University
+
+**2019–2021**　Specially Appointed Lecturer, Kindai University
+
+**2017–2019**　JSPS Research Fellow (DC2)
+
+## Education
+
+**2019**　Ph.D. in Economics, Kyushu University
+
+**2016**　M.A. in Economics, Kyushu University (early completion)
+
+**2015**　B.A. in Economics, Kyushu University
+
+## Memberships
+
+- Institute of Life Cycle Assessment, Japan
+- Pan Pacific Association of Input-Output Studies
+- International Input-Output Association
+
+## Research profiles
+
+[![](googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57192682633) · [Web of Science](https://www.webofscience.com/wos/author/record/F-8987-2018) · [ResearchGate](https://www.researchgate.net/profile/Fumiya_Nagashima) · [Kudos](https://www.growkudos.com/profiles/272576) · [LinkedIn](https://www.linkedin.com/in/fumiya-nagashima-154401160) · [日本の研究.com](https://research-er.jp/researchers/view/791673)
+
+[Publications](publications.qmd) · [Conference presentations](talks.qmd)
