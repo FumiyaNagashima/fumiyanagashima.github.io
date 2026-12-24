@@ -1,5 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap');
 body{color:#183848;background:#fafaf6;font-family:system-ui,"Yu Gothic",sans-serif;line-height:1.74}
-.navbar{padding:1rem 4vw}.navbar-title,h1,h2,.tile h3{font-family:Georgia,"Yu Mincho",serif}
+.navbar{padding:1rem 4vw}.navbar-title,h1,h2,.tile h3{font-family:Segoe UI,"Yu Gothic",serif}
 .navbar-title{font-size:1.44rem}.navbar .nav-link{color:#f3f6f5;padding-inline:12px!important}.navbar .nav-link.active{color:#8ce2cf}
 main a{color:#066861;text-underline-offset:4px;text-decoration-thickness:1px}main a:hover{color:#963c1a}
 h1{font-size:clamp(2rem,4vw,3.6rem);font-weight:400}h2{font-size:1.9rem;border-color:#becfc9;padding-bottom:.55rem}
@@ -20,3 +21,53 @@ details.paper{padding-bottom:1rem;margin-bottom:.45rem;border-bottom:1px solid #
 details.paper summary{cursor:pointer;color:#066861;font-size:.9rem;font-weight:600;padding:.2rem .75rem;border:1px solid #a5c9bf;border-radius:.4rem;width:fit-content}
 details.paper summary:hover,details.paper[open] summary{background:#e0f1ec}
 details.paper p{margin:.7rem 0 0;border-left:3px solid #258577;background:#edf4ef;padding:.8rem 1rem;font-size:.95rem}
+
+/* ========================================
+   Typography
+   ======================================== */
+
+/* 本文 */
+body {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* 左上のサイト名 */
+.navbar-title {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* ナビゲーションメニュー */
+.navbar .nav-link {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 500;
+}
+
+/* ページタイトル・氏名 */
+h1 {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+/* Research Interests、Newsなど */
+h2 {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* 小見出し */
+h3, .tile h3 {
+  font-family: "Inter", "Noto Sans JP", sans-serif;
+  font-weight: 500;
+}
+
+/* 日本語のタイトル */
+html[lang="ja"] h1 {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}

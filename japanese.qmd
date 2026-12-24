@@ -7,9 +7,7 @@ lang: ja
 
 環境経済学・産業連関分析・経済統計・産業エコロジー
 
-nagashima [at] eco.kindai.ac.jp （[at] を @ に置き換えてください）
-
-[![](googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/)
+[![](images/email.svg){.profile-icon} Email](mailto:nagashima@eco.kindai.ac.jp){.profile-link} · [![](images/googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](images/orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [![](images/researchgate.svg){.profile-icon} ResearchGate](https://www.researchgate.net/profile/Fumiya-Nagashima-2){.profile-link} · [![](images/github.svg){.profile-icon} GitHub](https://github.com/FumiyaNagashima){.profile-link} · [![](images/linkedin.png){.profile-icon} LinkedIn](https://jp.linkedin.com/in/fumiya-nagashima-154401160){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/?lang=en)
 
 ## 研究紹介
 
@@ -17,14 +15,16 @@ nagashima [at] eco.kindai.ac.jp （[at] を @ に置き換えてください）
 
 - [中間財の輸出に伴う温室効果ガス排出](https://doi.org/10.1016/j.eneco.2025.108283)の変化を、生産技術や需要の変化から分析しています。
 - [EUの炭素国境調整措置](https://doi.org/10.1016/j.jenvman.2025.126209)と中国の対抗措置が、経済と排出量に与える影響を検討しています。
-- [日本の製造品需要と強制労働リスク](https://www.researchsquare.com/article/rs-10350693/v1)の関係を推計しています。推計値は需要に帰属するリスクの規模を表し、個別の企業での被害を特定するものではありません（プレプリント）。
+- [日本の製造品需要と強制労働リスク](https://www.researchsquare.com/article/rs-10350693/v1)の関係を推計しています（プレプリント）。
 - [アフリカの食料安全保障](https://doi.org/10.1016/j.egyr.2026.109103)を、穀物の供給に必要なエネルギーの観点から研究しています。
 
 [論文一覧](publications.qmd)　[学会発表](talks.qmd)
 
 ## 略歴
 
-2015年 九州大学経済学部経済経営学科卒業。2016年 同大学大学院経済学府経済システム専攻修士課程早期修了。2019年 同博士後期課程修了。博士（経済学）。
+- 2015年 九州大学経済学部経済経営学科卒業
+- 2016年 同大学大学院経済学府経済システム専攻修士課程早期修了
+- 2019年 同博士後期課程修了
 
 日本学術振興会特別研究員（DC2）、近畿大学経済学部特任講師、同講師を経て、2022年より現職。
 

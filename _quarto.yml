@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  render: ["*.qmd"]
+  render: ["*.qmd", "!research.qmd"]
 website:
   title: Fumiya Nagashima
   navbar:
@@ -10,8 +10,6 @@ website:
     right:
       - text: Home
         href: index.qmd
-      - text: Research
-        href: research.qmd
       - text: Publications
         href: publications.qmd
       - text: Talks
@@ -20,7 +18,7 @@ website:
         href: cv.qmd
       - text: 日本語
         href: japanese.qmd
-  page-footer: "© Fumiya Nagashima · Kindai University"
+  page-footer: "© Fumiya Nagashima"
 format:
   html:
     theme: cosmo

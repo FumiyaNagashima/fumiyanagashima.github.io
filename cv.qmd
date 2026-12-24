@@ -28,6 +28,6 @@ title: Curriculum vitae
 
 ## Research profiles
 
-[![](googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57192682633) · [Web of Science](https://www.webofscience.com/wos/author/record/F-8987-2018) · [ResearchGate](https://www.researchgate.net/profile/Fumiya_Nagashima) · [Kudos](https://www.growkudos.com/profiles/272576) · [LinkedIn](https://www.linkedin.com/in/fumiya-nagashima-154401160) · [日本の研究.com](https://research-er.jp/researchers/view/791673)
+[Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57192682633) · [Web of Science](https://www.webofscience.com/wos/author/record/F-8987-2018) · [ResearchGate](https://www.researchgate.net/profile/Fumiya_Nagashima) · [Kudos](https://www.growkudos.com/profiles/272576) · [LinkedIn](https://www.linkedin.com/in/fumiya-nagashima-154401160) · [日本の研究.com](https://research-er.jp/researchers/view/791673)
 
 [Publications](publications.qmd) · [Conference presentations](talks.qmd)

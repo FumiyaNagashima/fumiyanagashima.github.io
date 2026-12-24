@@ -3,9 +3,24 @@ pagetitle: "Fumiya Nagashima | Environmental Economics"
 description: "Research on international trade, emissions and labour risks at Kindai University, Japan."
 ---
 
-:::: {.hero}
-::: {.intro}
+
+```{=html}
+<style>
+.home-bio {display:flow-root;margin:1.3rem 0 1.5rem}
+.home-bio .portrait {float:right;width:138px;max-height:186px;object-fit:contain;margin:.4rem 0 1rem 2rem;border-radius:8px}
+.home-bio h1 {margin:.4rem 0 1rem}
+.home-bio p {max-width:unset}
+@media(max-width:600px){
+.home-bio .portrait {width:82px;max-height:115px;margin:0 0 .6rem .7rem}
+.home-bio h1 {font-size:1.85rem}
+}
+</style>
+```
+
+::: {.home-bio}
+![](images/profile.jpg){.portrait fig-alt="Fumiya Nagashima"} 
 [Environmental economics]{.tag}
+
 
 # Fumiya Nagashima
 
@@ -14,47 +29,15 @@ Faculty of Economics, Kindai University, Japan
 
 I study how trade connects the goods we buy to emissions, energy use and labour risks in the countries that produce them.
 
-[![](images/googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](images/orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [![](images/researchgate.svg){.profile-icon} ResearchGate](https://www.researchgate.net/profile/Fumiya-Nagashima-2){.profile-link} · [![](images/github.svg){.profile-icon} github](https://github.com/FumiyaNagashima){.profile-link} · [![](images/linkedin.png){.profile-icon} LinkedIn](https://jp.linkedin.com/in/fumiya-nagashima-154401160){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/?lang=en)
+[![](images/email.svg){.profile-icon} Email](mailto:nagashima@eco.kindai.ac.jp){.profile-link} · [![](images/googlescholar.svg){.profile-icon} Google Scholar](https://scholar.google.co.jp/citations?hl=ja&user=_IlYC5IAAAAJ){.profile-link} · [![](images/orcid.svg){.profile-icon} ORCID](https://orcid.org/0000-0001-6112-9105){.profile-link} · [![](images/researchgate.svg){.profile-icon} ResearchGate](https://www.researchgate.net/profile/Fumiya-Nagashima-2){.profile-link} · [![](images/github.svg){.profile-icon} GitHub](https://github.com/FumiyaNagashima){.profile-link} · [![](images/linkedin.png){.profile-icon} LinkedIn](https://jp.linkedin.com/in/fumiya-nagashima-154401160){.profile-link} · [researchmap](https://researchmap.jp/fumiya-nagashima/?lang=en)
 
-nagashima [at] eco.kindai.ac.jp
 :::
 
-::: {.art}
-![](images/network.svg){fig-alt="Decorative illustration of interconnected supply chains"}
-:::
-::::
+## Research Interests
 
-## Selected research
+Environmental economics, industrial ecology, and multi-regional input–output analysis.
 
-::::: {.tiles}
-::: {.tile}
-[01  /  Trade]{.tag}
-
-### [Emissions in intermediate goods exports](https://doi.org/10.1016/j.eneco.2025.108283)
-
-How do changes in production technology and demand downstream affect emissions along a supply chain?
-
-*Energy Economics* · 2025
-:::
-::: {.tile}
-[02  /  Food]{.tag}
-
-### [Grain and food security in Africa](https://doi.org/10.1016/j.egyr.2026.109103)
-
-How much energy does it take to supply grain, and what does that mean for food security?
-
-*Energy Reports* · 2026
-:::
-::: {.tile}
-[03  /  Labour]{.tag}
-
-### [Japan’s demand for manufactured goods](https://www.researchsquare.com/article/rs-10350693/v1)
-
-Where in the world do supply chains serving Japanese demand face forced labour risks?
-
-*Research Square* · Preprint
-:::
-:::::
+My current research focuses on carbon emissions embodied in trade, climate policy, food security, and forced labour risks in global supply chains.
 
 [All publications →](publications.qmd)
 
